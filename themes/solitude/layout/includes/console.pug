@@ -48,13 +48,13 @@ div#console
                             ul.card-archive-list
                                 each value, key in archives
                                     li.item
-                                        a(href=`/archives/${key}/`)
+                                        a(href=url_for(`/archives/${key}/`))
                                             span.date= key
                                             .count-group
                                                 span.count= value
                                                 span.unit= __('console.archive_unit')
                                 li.item
-                                    a(href='/archives/')
+                                    a(href=url_for('/archives/'))
                                         span.date= __('console.archive_all')
                                         .count-group
                                             span.count= site.posts.length

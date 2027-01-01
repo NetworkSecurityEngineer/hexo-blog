@@ -21,7 +21,7 @@
             -  const encodedPath = encodeURIComponent(path);
             -  const encodedTitle = encodeURIComponent(page.title);
             -  const encodedDescription = encodeURIComponent(page.description);
-            -  const encodedIcon = encodeURIComponent(page.cover || theme.site.icon);
+            -  const encodedIcon = encodeURIComponent(url_for(page.cover || theme.site.icon));
             each item in theme.post.share.list || []
                 case item
                     when 'qq'

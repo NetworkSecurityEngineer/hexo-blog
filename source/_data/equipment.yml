@@ -2,7 +2,6 @@
   description: 开发设备
   equipment_list:
     - name: 笔记本电脑
-      image: /img/equipment/laptop.jpg
+      image: /img/default.avif
       specification: 16 GB / 1 TB
       description: 主力开发设备
-      link: /posts/my-setup/

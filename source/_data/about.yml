@@ -93,7 +93,7 @@ likes:
     tips: 音乐偏好
     title: 民谣、古典、轻音乐
     subtips: 跟 小萌虎 一起欣赏更多音乐
-    button: true
+    button: false
     button_text: 更多推荐
     button_link: /music/
 
@@ -105,7 +105,7 @@ tj: # 统计
   desc: 本站采用自建数据统计
   button_text: 文章统计
   button_link: /charts/
-  button: true
+  button: false
 
 # 个人信息模块
 oneself: # 按需填写

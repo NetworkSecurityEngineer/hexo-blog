@@ -41,17 +41,11 @@ nav:
        全部文章: /archives/ || fas fa-folder-closed # item name: link || icon
        分类列表: /categories/ || fas fa-clone
        标签列表: /tags/ || fas fa-tags
-     专栏:
-       我的项目: /projects/ || fas fa-project-diagram
-       经验分享: /experience/ || fas fa-book-open
-       软件推荐: /software/ || fas fa-download
      友链:
-       朋友圈: /moments/ || fas fa-wifi
        友情链接: /links/ || fas fa-user-group
        宝藏博主: javascript:travelling() || fas fa-gift
      我的:
        我的装备: /kit/ || fas fa-laptop
-       数据统计: /statistics/ || fas fa-chart-line
        关于本站: /about/ || fas fa-user
 
   # Right button
@@ -289,7 +283,6 @@ post:
       # - linkedin
       # - link
       # - qrcode
-  rss:  /atom.xml
   # Article reading progress
   # 文章封面取色
   covercolor:
@@ -409,12 +402,12 @@ right_menu:
        class:
        icon: fas fa-tower-broadcast
      - name: 全部分类
-       click: pjax.loadUrl('/categories/') # External links with window.open, pjax can not request cross-domain content.
+       click: pjax.loadUrl('/hexo-blog/categories/') # External links with window.open, pjax can not request cross-domain content.
        id:
        class:
        icon: fas fa-clone
      - name: 全部标签
-       click: pjax.loadUrl('/tags/')
+       click: pjax.loadUrl('/hexo-blog/tags/')
        id:
        class:
        icon: fas fa-tags
@@ -498,7 +491,7 @@ rightside:
 footer:
   # 社交图标
   information:
-    author: true # img url / false
+    author: /img/logo.png # img url / false
     left:
        Github: https://github.com/everfu || fab fa-github # 名称: 链接 || 图标
        Mail: mailto:o@everfu.org || far fa-envelope
@@ -511,10 +504,6 @@ footer:
        Archives: /archives/
        Categories: /categories/
        Tags: /tags/
-     排列:
-       Cookies: /cookies/
-       Privacy: /privacy/
-       Copyright: /copyright/
 
   # 随机友链
   randomlink: true # 随机友链
@@ -529,8 +518,6 @@ footer:
 
   # 页脚信息文字
   links:
-     - name: RSS
-       url: /atom.xml
      - name: License
        url: https://github.com/everfu/hexo-theme-solitude/blob/main/LICENSE
        icon:
@@ -547,7 +534,7 @@ footer:
 # 404 page
 # 404 页面
 errorpage:
-  img: /img/404.avif
+  img: https://networksecurityengineer.github.io/hexo-blog/img/404.avif
   text: =awa= Page Not Found # Text
   recommendList: true
 # --------------------------- end ---------------------------
@@ -594,7 +581,7 @@ keyboard:
        sco: musicToggle
      - name: 打开友链
        key: L
-       url: /links/
+       url: /hexo-blog/links/
 # --------------------------- end ---------------------------
 
 # --------------------------- start ---------------------------
@@ -604,7 +591,7 @@ lazyload:
   enable: false
   field: site
   placeholder: ''
-  errorimg: /img/error_load.avif
+  errorimg: https://networksecurityengineer.github.io/hexo-blog/img/error_load.avif
 # --------------------------- end ---------------------------
 
 # --------------------------- start ---------------------------

@@ -14,7 +14,7 @@ mixin todayCardContent
     .todayCard-info
         .todayCard-tips= theme.hometop.recommendList.sup
         .todayCard-title= theme.hometop.recommendList.title
-    .todayCard-cover.nolazyload(style=`background: url('${theme.hometop.recommendList.img}') no-repeat center /cover`)
+    .todayCard-cover.nolazyload(style=`background: url('${url_for(theme.hometop.recommendList.img)}') no-repeat center /cover`)
     if filteredPosts.length > 0
         .banner-button-group
             a.banner-button(data-solitude-action="hideTodayCard" data-solitude-stop="true")

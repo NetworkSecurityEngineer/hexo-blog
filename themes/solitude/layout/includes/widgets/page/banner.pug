@@ -1,4 +1,4 @@
-.author-content.author-content-item.single.sharePage(style=`background: url(${page.cover}) no-repeat center; background-size: cover;`)
+.author-content.author-content-item.single.sharePage(style=`background: url(${url_for(page.cover)}) no-repeat center; background-size: cover;`)
     .card-content
         .author-content-item-tips= page.desc
         span.author-content-item-title= page.title
