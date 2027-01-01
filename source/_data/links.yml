@@ -1,0 +1,44 @@
+swiper: true
+banner_suffix: ""
+links:
+  - class_name: 朋友们
+    descr: 我关注的个人站点
+    type: item # item / card / discn
+    suffix: ""
+    link_list:
+      - name: 张洪博客
+        link: https://example.com
+        avatar: https://example.com/avatar.png
+        descr: 一个示例站点
+        tag: 朋友
+        color: "#425AEF"
+      - name: 星港博客
+        link: https://example.com
+        avatar: https://example.com/avatar.png
+        descr: 一个示例站点
+        tag: 朋友
+        color: "#425AEF"
+      - name: 新锐博客
+        link: https://example.com
+        avatar: https://example.com/avatar.png
+        descr: 一个示例站点
+        tag: 朋友
+        color: "#425AEF"
+      - name: HaoUp
+        link: https://example.com
+        avatar: https://example.com/avatar.png
+        descr: 一个示例站点
+        tag: 朋友
+        color: "#425AEF"
+      - name: CIK
+        link: https://blog.cikcc.com/
+        avatar: https://example.com/avatar.png
+        descr: 一个示例站点
+        tag: 朋友
+        color: "#425AEF"
+      - name: Mo的记事簿
+        link: https://example.com
+        avatar: https://example.com/avatar.png
+        descr: 一个示例站点
+        tag: 朋友
+        color: "#425AEF"
